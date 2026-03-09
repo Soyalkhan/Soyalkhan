@@ -102,9 +102,14 @@ const soyal = {
 
 <div align="center">
 
-![Soyal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Soyalkhan&show_icons=true&theme=github_dark&hide_border=true&count_private=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Soyalkhan&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Soyalkhan&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165" alt="Top Languages" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soyalkhan&layout=compact&theme=github_dark&hide_border=true)
+</div>
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Soyalkhan&theme=github-dark&hide_border=true)
 
 </div>
 
